@@ -1,0 +1,9 @@
+.DS_Store
+build/
+*.xcodeproj/
+*.xcworkspace/
+DerivedData/
+*.ipa
+*.p12
+*.mobileprovision
+TapCounter/Assets.xcassets/AppIcon.appiconset/AppIcon.png
